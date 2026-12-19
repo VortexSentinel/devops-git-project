@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
